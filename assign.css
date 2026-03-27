@@ -1,0 +1,42 @@
+cssbody {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#container {
+    padding: 40px;
+    border: #f4f6f8 solid 1px;
+    height: 80%;
+    width: 80%;
+    margin: 0 auto;
+    background: whitesmoke;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.child{
+    width: 32%;
+    background: ghostwhite;
+    height: 60px;
+    width: 400px;
+    padding: 5px;
+    border-radius: 12px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgb(125, 123, 123);
+}
+.child i,.child svg,.child img {
+    margin-left: 10px;
+}

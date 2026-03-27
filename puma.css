@@ -1,0 +1,145 @@
+#advertisement{
+    border: 2px solid violet;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+
+}
+nav{
+    border: 2px solid green;
+    height: 60px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    position: sticky;
+    top:fixed;
+}
+.heading,.icons{
+    border: 2px solid blue;
+    height: 90%; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+
+}
+.heading{
+    width:50%;
+    
+}
+.icons{
+    width: 40%;
+
+}
+b{
+    
+     color:white;
+     
+}
+b:hover{
+    border: 1px solid grey;
+    color:gray;
+
+}
+i{
+    color: white;
+}
+#box{
+    border: 2px solid black;
+    height: 300px;
+    width: 100%;
+    display:flex;
+justify-content:space-evenly;
+   align-items:center;
+   gap: 2%;
+   
+   
+}
+ .names{ 
+  border: 2px solid orange;  
+ height: 45%;
+ width: 18%;
+ border-radius: 50%;
+ position: relative;
+ right: 7%;
+ background-color: grey;
+ 
+  
+ }
+  
+
+ /* div{
+    border: 2px solid palevioletred;
+    height:400px ;
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center;
+    position: relative;
+ } */
+ .box2{
+    height: 75%;
+    width: 100%;
+    background-color: orangered;
+    position: absolute;
+    left :0%;
+    
+    
+    
+ }
+h3{
+    color: black;
+
+ }
+
+ .btn{
+    border: 2px solid white;
+        background-color: white;
+        color: black;
+        position: relative;
+        bottom: 30%;
+        
+    }
+    
+    
+  .video{
+height: 95%;
+width:40%;
+
+left: 65%;
+position: relative; 
+position: absolute;
+overflow: hidden;
+
+ } 
+.box4{
+    border: 2px solid white;
+    height: 60%;
+    width: 70%;
+    position: absolute;
+}
+
+  #image{
+    height:60%;
+    width: 70%;
+    
+    
+
+    
+ }
+ #videoo{
+width: 80%; height: 80%; object-fit: cover; 
+ }
+h1{
+    font-size: 125%;
+    padding: 20px;
+
+}
+#bold{
+    color: black;
+}
+h4{
+    position: relative;
+    bottom: 40%;
+    left:55%;
+}

@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  background-color: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: rgba(0,0,0,0.8);
+}
+
+.logo {
+  color: red;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.banner {
+  background: url('https://image.tmdb.org/t/p/original/your-banner.jpg') center/cover no-repeat;
+  color: white;
+  height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 40px;
+}
+
+.banner-content h1 {
+  font-size: 3rem;
+}
+
+.btn {
+  background: red;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.row {
+  margin: 20px;
+}
+
+.row h2 {
+  margin-left: 20px;
+}
+
+.row-posters {
+  display: flex;
+  overflow-x: scroll;
+  padding: 20px;
+}
+
+.row-posters img {
+  max-height: 150px;
+  margin-right: 10px;
+  transition: transform 0.3s;
+}
+
+.row-posters img:hover {
+  transform: scale(1.1);
+}
+.banner {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 40px;
+}

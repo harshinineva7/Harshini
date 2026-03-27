@@ -1,0 +1,47 @@
+
+nav{
+    border: 2px solid purple;
+    height: 100px;
+    display: flex;
+    justify-content:   space-between;
+    align-items: center;
+    background-image: linear-gradient(black,white);
+    border: none;
+}
+.c1,.c2{
+    border: 2px solid purple;
+    height: 100%;
+border: none;
+}
+.c1{
+    width: 15%;
+    display: flex;
+    
+    
+}
+.c2{
+    width: 70%;
+    display: flex;
+justify-content:  space-evenly;
+}
+img{
+    height:100%;
+    width: 100%;
+    mix-blend-mode:lighten;
+    
+}
+h1:hover{
+color: antiquewhite;
+}
+@media screen and (min-width:0px) and (max-width:240px) {
+    .watch{
+        display:none;
+    }
+    
+}
+@media screen and (min-width:0px) and (max-width:241px) {
+    .i-phone{
+        display: none;
+    }
+    
+}

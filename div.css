@@ -1,0 +1,25 @@
+#parent{
+    border:2px solid  green;
+    height:500px;
+    width:400px;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    background-image:url(https://www.india.com/wp-content/uploads/2024/08/M.-Chinnaswamy-Stadium.jpg) ;
+background-size: 100% 100%;}
+
+.child1,.child2{
+ border:2px solid green;
+height:150px; 
+width:150px;
+background-image: url(https://tse1.mm.bing.net/th/id/OIP.IUMkq_-WZniimW0eLqZT9AHaHE?rs=1&pid=ImgDetMain&o=7&rm=3);
+background-size:100% 100%;
+border:none;
+}
+.child2{
+    border-radius: 50%;
+    background-image: url(https://i.pinimg.com/originals/f9/0e/57/f90e578dae836eec1b6c3faad3037861.jpg);
+}
+h1:hover{
+color: white;
+}

@@ -1,0 +1,39 @@
+body{
+    color:green;
+    background:linear-gradient(rgb(167, 116, 116));
+
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.header{
+    text-align: center;
+    padding: 50px;
+  background: linear-gradient(135deg, #a56363, #444);
+  color: white;
+}
+.navgi {
+  text-align: center;
+  background: #222;
+  padding: 10px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+.project1 {
+  width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.image{
+    width: 400px;
+}
+.about{
+  border: #222;
+}

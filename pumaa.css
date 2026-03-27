@@ -1,0 +1,141 @@
+#advertisement {
+  border: 2px solid violet;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav {
+  border: 2px solid green;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  position: sticky;
+  top: 0; /* fixed sticky nav */
+  z-index: 1000;
+}
+
+.heading, .icons {
+  border: 2px solid blue;
+  height: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heading {
+  width: 50%;
+}
+
+.icons {
+  width: 40%;
+}
+
+b {
+  color: white;
+}
+
+b:hover {
+  border: 1px solid grey;
+  color: gray;
+}
+
+i {
+  color: white;
+}
+
+#box {
+  border: 2px solid black;
+  height: 300px;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 2%;
+}
+
+.names {
+  border: 2px solid orange;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: grey;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.box2 {
+  height: 75%;
+  width: 100%;
+  background-color: orangered;
+  position: absolute;
+  left: 0;
+  text-align: center;
+}
+
+h3 {
+  color: black;
+}
+
+.btn {
+  border: 2px solid white;
+  background-color: white;
+  color: black;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: black;
+  color: white;
+}
+
+.video {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 40%;
+  height: 95%;
+  overflow: hidden;
+}
+
+.box4 {
+  border: 2px solid white;
+  height: 50%;
+  width: 60%;
+  position: relative;
+  top: 30%;
+}
+
+#image {
+  height: 50%;
+  width: 50%;
+}
+
+#videoo {
+  width: 80%;
+  height: 60%;
+  object-fit: cover;
+  position: absolute;
+}
+
+h1 {
+  font-size: 125%;
+  padding: 20px;
+}
+
+#bold {
+  color: black;
+}
+
+h4 {
+  position: relative;
+  bottom: 40%;
+  left: 55%;
+}

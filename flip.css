@@ -1,0 +1,38 @@
+nav{
+    border:2px solid black;
+    height:150px;
+    width:100%;
+    display:flex;
+    justify-content: space between;
+    
+}
+div{
+    border: 2px solid black;
+    height: 50%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.box{
+    border: 2px solid color black;
+    height: 50%;
+    width: 55%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.flipkart{
+    width: 20%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#loc{
+
+    width: 20%;
+    display: flex; 
+}
